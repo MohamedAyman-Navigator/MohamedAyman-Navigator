@@ -63,7 +63,7 @@ Data Scientist and Junior Machine Learning Engineer studying **Data Science & Ar
       <p><sub><code>OpenCV</code> · <code>NumPy</code> · <code>Python</code> · <code>pytest</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4>Web Gallery to PDF (v1.2.1)</h4>
+      <h4><a href="https://github.com/MohamedAyman-Navigator/web-gallery-to-pdf">Web Gallery to PDF (v1.2.1)</a></h4>
       <p>Zero-dependency <b>Manifest V3 Chrome Extension</b> with a native Side Panel interface for cleanly capturing and exporting multi-page web galleries and digital comics into PDF documents.</p>
       <p><b>Impact:</b> Verified with an automated <code>18-scenario Playwright</code> end-to-end test suite.</p>
       <p><sub><code>JavaScript</code> · <code>Chrome MV3</code> · <code>HTML5/CSS3</code> · <code>Playwright</code></sub></p>
