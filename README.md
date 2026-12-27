@@ -109,14 +109,10 @@ Data Scientist and Junior Machine Learning Engineer studying **Data Science & Ar
 ### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=MohamedAyman-Navigator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=38bdae&text_color=a9b1d6" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MohamedAyman-Navigator&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=a9b1d6" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=MohamedAyman-Navigator&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=38bdae&text_color=a9b1d6" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=MohamedAyman-Navigator&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=a9b1d6" height="165" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedAyman-Navigator&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=MohamedAyman-Navigator&theme=tokyonight&hide_border=true&background=1A1B27&ring=70A5FD&fire=38BDAE&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=70A5FD&sideLabels=A9B1D6&dates=A9B1D6" height="165" alt="GitHub Streak" />
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1a1b27,100:0d1117&height=95&section=footer" width="100%" />
